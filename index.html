@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ORO ENTERPRISE - Fresh, delicious and affordable street food. Order samosas and smocha online.">
+    <meta name="keywords" content="ORO Enterprise, samosa, smocha, food Kenya, food ordering">
+    <meta name="author" content="ORO ENTERPRISE">
+
+    <title>ORO ENTERPRISE | Food Ordering</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- GOOGLE ADSENSE:
+         After creating your AdSense account, paste Google's exact
+         verification/AdSense script below and above </head>.
+    -->
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+    <h1>🍽 ORO ENTERPRISE</h1>
+    <p>Fresh • Delicious • Affordable</p>
+</header>
+
+<nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#how-to-order">How to Order</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#contact">Contact</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#terms">Terms</a>
+</nav>
+
+<section class="hero">
+    <h2>WELCOME</h2>
+    <p>Order your favourite street food with one click.</p>
+</section>
+
+<section id="about" class="info-section">
+    <h2 class="title">ABOUT ORO ENTERPRISE</h2>
+    <div class="info-box">
+        <p>
+            ORO ENTERPRISE provides fresh, delicious and affordable
+            grab-and-go food. Our menu includes samosas and smocha
+            combinations prepared for customers looking for a convenient meal.
+        </p>
+        <p>
+            We aim to make ordering simple by displaying our food,
+            prices and ordering options clearly.
+        </p>
+        <p>
+            We are currently located at TAITA TAVETA UNIVERSITY with an aim of forecasting
+            Voi and other regions.
+        </p>
+    </div>
+</section>
+
+<section id="menu">
+
+<h2 class="title">OUR MENU</h2>
+
+<div class="food-grid">
+
+<div class="food-card">
+    <img src="assets/images/spiced-samosa.jpg" alt="Spiced Beef Samosa">
+    <h3>Spiced Beef Samosa</h3>
+    <p>KSh 50</p>
+    <div class="quantity">
+        <button onclick="decrease(0)" aria-label="Decrease spiced samosa quantity">−</button>
+        <span id="qty0">0</span>
+        <button onclick="increase(0)" aria-label="Increase spiced samosa quantity">+</button>
+    </div>
+</div>
+
+<div class="food-card">
+    <img src="assets/images/plain-samosa.jpg" alt="Plain Beef Samosa">
+    <h3>Plain Beef Samosa</h3>
+    <p>KSh 50</p>
+    <div class="quantity">
+        <button onclick="decrease(1)" aria-label="Decrease plain samosa quantity">−</button>
+        <span id="qty1">0</span>
+        <button onclick="increase(1)" aria-label="Increase plain samosa quantity">+</button>
+    </div>
+</div>
+
+<div class="food-card">
+    <img src="assets/images/smocha-boiled.jpg" alt="Smocha with Boiled Egg">
+    <h3>Smocha + Boiled Egg</h3>
+    <p>KSh 90</p>
+    <div class="quantity">
+        <button onclick="decrease(2)" aria-label="Decrease smocha boiled egg quantity">−</button>
+        <span id="qty2">0</span>
+        <button onclick="increase(2)" aria-label="Increase smocha boiled egg quantity">+</button>
+    </div>
+</div>
+
+<div class="food-card">
+    <img src="assets/images/smocha-omelette.jpg" alt="Smocha with Omelette">
+    <h3>Smocha + Omelette</h3>
+    <p>KSh 100</p>
+    <div class="quantity">
+        <button onclick="decrease(3)" aria-label="Decrease smocha omelette quantity">−</button>
+        <span id="qty3">0</span>
+        <button onclick="increase(3)" aria-label="Increase smocha omelette quantity">+</button>
+    </div>
+</div>
+
+</div>
+
+<div class="notice-offer">
+    (NOTICE OFFER: SAMOSA PACK OF 6 SAMOSAS, SELLS @ 200 KSh ONLY!!)
+</div>
+
+<div class="total-area">
+    <h2>TOTAL: KSh <span id="total">0</span></h2>
+
+    <button class="order-btn" onclick="sendOrder()">
+        <i class="fa-brands fa-whatsapp"></i>
+        Order Now
+    </button>
+</div>
+
+</section>
+
+<section id="how-to-order" class="info-section">
+    <h2 class="title">HOW TO ORDER</h2>
+    <div class="info-box">
+        <ol>
+            <li>Select your food using the + button.</li>
+            <li>Check the total displayed below the menu.</li>
+            <li>Click <strong>Order Now</strong> to open WhatsApp.</li>
+            <li>Review the automatically prepared order message.</li>
+            <li>Send the message and wait for confirmation.</li>
+        </ol>
+    </div>
+</section>
+
+<section id="reservation">
+
+<h2 class="title">Reserve Your Order</h2>
+
+<div class="reservation-box">
+
+<input type="text" id="name" placeholder="Your Name" autocomplete="name">
+
+<input type="tel" id="phone" placeholder="Phone Number" autocomplete="tel">
+
+<input type="datetime-local" id="pickup">
+
+<textarea id="notes" placeholder="Additional Details"></textarea>
+
+<button class="reserve-btn" onclick="reserveOrder()">
+    Confirm Reservation
+</button>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<p>
+    <i class="fa-solid fa-phone"></i>
+    <a href="tel:+254741085160">0741085160</a>
+</p>
+
+<p>
+    <i class="fa-brands fa-whatsapp"></i>
+    <a href="https://wa.me/254741085160" target="_blank" rel="noopener noreferrer">
+        WhatsApp Us
+    </a>
+</p>
+
+<p>
+    <i class="fa-solid fa-envelope"></i>
+    <a href="mailto:kedrianbrian@gmail.com">kedrianbrian@gmail.com</a>
+</p>
+
+</div>
+
+</section>
+
+<section id="privacy" class="legal-section">
+    <h2 class="title">PRIVACY POLICY</h2>
+    <div class="legal-box">
+        <p>
+            ORO ENTERPRISE respects the privacy of visitors and customers.
+            We may receive information that you voluntarily provide when
+            contacting us, making an enquiry or placing an order.
+        </p>
+
+        <h3>Information We May Receive</h3>
+        <p>
+            This may include your name, phone number, order details and
+            information you choose to provide through WhatsApp, email or
+            the reservation form.
+        </p>
+
+        <h3>How We Use Information</h3>
+        <p>
+            Information is used to respond to enquiries, process and
+            communicate about orders and reservations, and improve our service.
+        </p>
+
+        <h3>Cookies and Advertising</h3>
+        <p>
+            If Google AdSense is enabled, Google and its advertising partners
+            may use cookies or similar technologies to provide, personalize,
+            measure or improve advertising, subject to their applicable policies.
+        </p>
+
+        <h3>Third-Party Services</h3>
+        <p>
+            This website links to third-party services such as WhatsApp and
+            email providers. Their own privacy policies and terms may apply.
+        </p>
+
+        <h3>Contact</h3>
+        <p>
+            For privacy questions, contact ORO ENTERPRISE using the contact
+            details displayed on this website.
+        </p>
+    </div>
+</section>
+
+<section id="terms" class="legal-section">
+    <h2 class="title">TERMS &amp; CONDITIONS</h2>
+    <div class="legal-box">
+        <h3>Website Use</h3>
+        <p>
+            By using this website, you agree to use it lawfully and responsibly.
+        </p>
+
+        <h3>Food Prices</h3>
+        <p>
+            Prices displayed on the website may change. The final price should
+            be confirmed with ORO ENTERPRISE when an order is placed.
+        </p>
+
+        <h3>Orders and Reservations</h3>
+        <p>
+            Sending an order or reservation request through WhatsApp does not
+            by itself guarantee acceptance. Confirmation should be obtained
+            from ORO ENTERPRISE.
+        </p>
+
+        <h3>Availability</h3>
+        <p>
+            Food items are subject to availability.
+        </p>
+
+        <h3>Third-Party Services</h3>
+        <p>
+            WhatsApp, email and other external services are operated by their
+            respective providers and may have separate terms and policies.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year">2026</span> ORO ENTERPRISE</p>
+    <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms &amp; Conditions</a>
+        <a href="#contact">Contact</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
